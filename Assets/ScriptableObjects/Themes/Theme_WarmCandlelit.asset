@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e93e585338d643008c33f82113b7f21, type: 3}
+  m_Name: Theme_WarmCandlelit
+  m_EditorClassIdentifier: BlackLedger.Runtime::BlackLedger.Data.ThemeProfileSO
+  profileId: theme.warm_candlelit
+  displayName: Warm Candlelit Cathedral
+  ambientLight: {r: 0.13, g: 0.11, b: 0.09, a: 1}
+  directionalLightColor: {r: 0.94, g: 0.78, b: 0.59, a: 1}
+  directionalLightIntensity: 1
+  environmentTint: {r: 0.34, g: 0.24, b: 0.17, a: 1}
+  uiAccent: {r: 0.92, g: 0.7, b: 0.45, a: 1}

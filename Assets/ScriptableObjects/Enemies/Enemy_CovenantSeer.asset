@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a2fc989a44e5433f93e8b1e4e48ee1f, type: 3}
+  m_Name: Enemy_CovenantSeer
+  m_EditorClassIdentifier: BlackLedger.Runtime::BlackLedger.Data.EnemyArchetypeProfileSO
+  archetypeType: 2
+  displayName: Covenant Seer
+  description: Manipulates flow through card generation and intent breaks.
+  skillCards:
+  - {fileID: 11400000, guid: 22e9d441e936b4c258a55256e1771fa2, type: 2}
+  - {fileID: 11400000, guid: 693be772862f34a6cb3b5a82245dd28c, type: 2}
+  - {fileID: 11400000, guid: fcac85b1fe1e74d1296cb7f04f1e0b54, type: 2}
+  - {fileID: 11400000, guid: 9a883b9d83522440cb0014c42b504e55, type: 2}
+  aggressionWeight: 1
+  sustainWeight: 1
+  controlWeight: 1.45
+  hasPhaseTwo: 0
+  phaseTwoHealthThresholdNormalized: 0.5
+  phaseTwoAggressionMultiplier: 1.35
+  phaseTwoSustainMultiplier: 1.1
+  phaseTwoControlMultiplier: 1.25
+  phaseTwoDrawBonus: 1
+  phaseTwoFlatDamageBonus: 4

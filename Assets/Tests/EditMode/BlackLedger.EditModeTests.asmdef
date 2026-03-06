@@ -1,0 +1,21 @@
+{
+  "name": "BlackLedger.EditModeTests",
+  "rootNamespace": "BlackLedger.Tests",
+  "references": [
+    "BlackLedger.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

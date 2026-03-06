@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a2fc989a44e5433f93e8b1e4e48ee1f, type: 3}
+  m_Name: Enemy_PenitentWarden
+  m_EditorClassIdentifier: BlackLedger.Runtime::BlackLedger.Data.EnemyArchetypeProfileSO
+  archetypeType: 0
+  displayName: Penitent Warden
+  description: Defensive sentinel using restraint and denial.
+  skillCards:
+  - {fileID: 11400000, guid: 8648478a57ea84cd298e8572aceac48b, type: 2}
+  - {fileID: 11400000, guid: 587fe47d523dc4f3b86373b05acd7f0a, type: 2}
+  - {fileID: 11400000, guid: 1b9d51fc47fcb479e8d8c3de8a08c5d6, type: 2}
+  - {fileID: 11400000, guid: a75d89b6cd7fe4fbe9f363aaf2992061, type: 2}
+  aggressionWeight: 0.9
+  sustainWeight: 1.35
+  controlWeight: 1.3
+  hasPhaseTwo: 0
+  phaseTwoHealthThresholdNormalized: 0.5
+  phaseTwoAggressionMultiplier: 1.35
+  phaseTwoSustainMultiplier: 1.1
+  phaseTwoControlMultiplier: 1.25
+  phaseTwoDrawBonus: 1
+  phaseTwoFlatDamageBonus: 4

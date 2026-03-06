@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2899fdcfc0d89490182aa9534f6e7fef, type: 3}
+  m_Name: Skill_Lust_BlackRecall
+  m_EditorClassIdentifier: BlackLedger.Runtime::BlackLedger.Data.CardDefinitionSO
+  cardKind: 0
+  cardId: skill.lust.black_recall
+  displayName: Black Recall
+  description: A forbidden sigil that tears you from the field.
+  damage: 0
+  isRareRecallItem: 1
+  suit: 0
+  rank: 2
+  sinTag: 7
+  roleTag: 3
+  skillRarity: 3
+  overlayTargetRule: 0
+  retainAfterPlay: 0
+  exhaustAfterPlay: 1
+  effectList:
+  - effectType: 2
+    flatValue: 4
+    percentValue: 0
+    durationTurns: 0

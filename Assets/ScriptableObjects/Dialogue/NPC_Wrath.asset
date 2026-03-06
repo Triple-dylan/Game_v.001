@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d2119dcf2c0343afbad7c4dbbe07031, type: 3}
+  m_Name: NPC_Wrath
+  m_EditorClassIdentifier: BlackLedger.Runtime::BlackLedger.Data.DialogueNodeSO
+  speakerName: Wrath
+  text: Mercy is a delayed cruelty.
+  choices:
+  - choiceText: I stay my hand.
+    alignmentDelta: 4
+    requiredFlag: 
+    grantedFlag: wrath_stilled
+    nextNode: {fileID: 0}
+    endsDialogue: 1
+  - choiceText: I strike first.
+    alignmentDelta: -4
+    requiredFlag: 
+    grantedFlag: wrath_unleashed
+    nextNode: {fileID: 0}
+    endsDialogue: 1

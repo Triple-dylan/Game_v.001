@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 422e55b584cf8466894b66fcb297211f, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: BlackLedger.Runtime::BlackLedger.Data.GameConfigSO
+  minAlignment: -100
+  maxAlignment: 100
+  radiantThreshold: 40
+  profaneThreshold: -40
+  moveSpeed: 5.5
+  acceleration: 20
+  deceleration: 24
+  interactionRadius: 2.2
+  startingHandSize: 9
+  normalCardsPerPlay: 5
+  drawPerTurn: 1
+  aceBonusDraw: 1
+  allowInCombatReshuffle: 0
+  fatigueStartsOnEmptyDrawPile: 1
+  maxMulliganSwapCount: 4
+  playerMaxHealth: 100
+  enemyMaxHealth: 100
+  enemyCounterDamage: 5
+  runChainEncounterCount: 4
+  usePokerCombatLoop: 1
+  highCardDamage: 2
+  pairDamage: 5
+  twoPairDamage: 8
+  threeOfAKindDamage: 10
+  straightDamage: 12
+  flushDamage: 15
+  fullHouseDamage: 20
+  fourOfAKindDamage: 25
+  straightFlushDamage: 30
+  rankScalingStart: 5
+  rankScalingPerRank: 1
+  enableSuitFlavorBonuses: 0
+  heartsHealBonus: 2
+  spadesCritChanceBonus: 10
+  diamondsEnergyBonus: 1
+  clubsShieldBonus: 1
+  handArcDegrees: 42
+  handSpacing: 126
+  hoverLift: 40
+  hoverScale: 1.12
+  hoverAnimSeconds: 0.08
+  playAnimSeconds: 0.18
+  discardAnimSeconds: 0.14
+  enemyHitFlashSeconds: 0.12
+  cameraShakeAmplitude: 0.35
+  cameraShakeDuration: 0.12
+  skillCardPool:
+  - {fileID: 11400000, guid: 8648478a57ea84cd298e8572aceac48b, type: 2}
+  - {fileID: 11400000, guid: 587fe47d523dc4f3b86373b05acd7f0a, type: 2}
+  - {fileID: 11400000, guid: 6030c7177ee184ffcbd04c8938a5d6aa, type: 2}
+  - {fileID: 11400000, guid: 9336b2deffbd54309a4382b36848d734, type: 2}
+  - {fileID: 11400000, guid: ad509cd1749a14c688a6a3b13f6df530, type: 2}
+  - {fileID: 11400000, guid: 811ce9ba1c62a4baf84361a4199b9f92, type: 2}
+  - {fileID: 11400000, guid: 22e9d441e936b4c258a55256e1771fa2, type: 2}
+  - {fileID: 11400000, guid: 693be772862f34a6cb3b5a82245dd28c, type: 2}
+  - {fileID: 11400000, guid: 1b9d51fc47fcb479e8d8c3de8a08c5d6, type: 2}
+  - {fileID: 11400000, guid: a75d89b6cd7fe4fbe9f363aaf2992061, type: 2}
+  - {fileID: 11400000, guid: 9bd027c6816654481976ce49b0cf71fc, type: 2}
+  - {fileID: 11400000, guid: eb64f5afb00af49688ee884348ba13cd, type: 2}
+  - {fileID: 11400000, guid: fcac85b1fe1e74d1296cb7f04f1e0b54, type: 2}
+  - {fileID: 11400000, guid: 9a883b9d83522440cb0014c42b504e55, type: 2}
+  totemPool:
+  - {fileID: 11400000, guid: 1b82cbcab58aa4c3b866edc42c871f1d, type: 2}
+  - {fileID: 11400000, guid: b5558d30684304e29b12c3b43b1906b2, type: 2}
+  - {fileID: 11400000, guid: ea1d91aa6e6294c96b4c5adaa6dabcd0, type: 2}
+  enemyArchetypes:
+  - {fileID: 11400000, guid: 994848bb21c55415a93a542ffe5e98de, type: 2}
+  - {fileID: 11400000, guid: b4cdf97a5145746c9bcb78482b9e841c, type: 2}
+  - {fileID: 11400000, guid: 15cd44f8988d74e09a01cfe19730186d, type: 2}
+  - {fileID: 11400000, guid: 101c3b6e6feed43459c787199fbaaff1, type: 2}
+  themeProfiles:
+  - {fileID: 11400000, guid: f914fa7d095ff42f889df66cba3b3c3b, type: 2}
+  - {fileID: 11400000, guid: 1bdcd86c6841f41bf8dccbfcdf20fe57, type: 2}
+  - {fileID: 11400000, guid: 23705a9250b7d4d7cb69e7c3136a9c81, type: 2}

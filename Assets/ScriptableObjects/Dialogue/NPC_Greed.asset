@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d2119dcf2c0343afbad7c4dbbe07031, type: 3}
+  m_Name: NPC_Greed
+  m_EditorClassIdentifier: BlackLedger.Runtime::BlackLedger.Data.DialogueNodeSO
+  speakerName: Greed
+  text: Every debt is sacred. What do you offer?
+  choices:
+  - choiceText: I offer restraint.
+    alignmentDelta: 4
+    requiredFlag: 
+    grantedFlag: greed_restrained
+    nextNode: {fileID: 0}
+    endsDialogue: 1
+  - choiceText: I offer appetite.
+    alignmentDelta: -4
+    requiredFlag: 
+    grantedFlag: greed_indulged
+    nextNode: {fileID: 0}
+    endsDialogue: 1

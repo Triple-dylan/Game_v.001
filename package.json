@@ -1,0 +1,24 @@
+{
+  "name": "black-ledger-visual-tests",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Playwright visual and smoke tests for The Black Ledger WebGL build",
+  "scripts": {
+    "visual:setup": "npm install && npx playwright install chromium",
+    "visual:deps": "node tools/playwright/ensure-node-modules.js && npx playwright install chromium",
+    "visual:build": "node tools/playwright/unity-webgl-build.js",
+    "visual:build:fast": "node tools/playwright/unity-webgl-build.js --fast",
+    "visual:build:hub": "node tools/playwright/unity-webgl-build.js --fast --hub-only",
+    "visual:test": "npx playwright test",
+    "visual:test:hub": "npx playwright test -g \"hub scene baseline\"",
+    "visual:test:combat": "npx playwright test -g \"combat scene baseline\"",
+    "visual:test:quick": "npx playwright test -g \"hub scene baseline\"",
+    "visual:baseline": "npx playwright test --update-snapshots",
+    "visual:test:ui": "npx playwright test --ui",
+    "visual:report": "npx playwright show-report",
+    "visual:doctor": "node tools/playwright/doctor.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0"
+  }
+}

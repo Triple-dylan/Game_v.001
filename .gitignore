@@ -1,0 +1,21 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+
+# OS / tooling
+.DS_Store
+
+# Node
+/node_modules/
+
+# Local artifacts
+/artifacts/
+
+# Crash reports
+sysinfo.txt

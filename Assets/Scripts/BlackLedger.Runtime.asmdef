@@ -1,0 +1,17 @@
+{
+  "name": "BlackLedger.Runtime",
+  "rootNamespace": "BlackLedger",
+  "references": [
+    "Cinemachine",
+    "Unity.RenderPipelines.Core.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a2fc989a44e5433f93e8b1e4e48ee1f, type: 3}
+  m_Name: Enemy_ProfaneDuelist
+  m_EditorClassIdentifier: BlackLedger.Runtime::BlackLedger.Data.EnemyArchetypeProfileSO
+  archetypeType: 1
+  displayName: Profane Duelist
+  description: Fast lethal pressure with explosive overlays.
+  skillCards:
+  - {fileID: 11400000, guid: 6030c7177ee184ffcbd04c8938a5d6aa, type: 2}
+  - {fileID: 11400000, guid: 9336b2deffbd54309a4382b36848d734, type: 2}
+  - {fileID: 11400000, guid: ad509cd1749a14c688a6a3b13f6df530, type: 2}
+  - {fileID: 11400000, guid: 811ce9ba1c62a4baf84361a4199b9f92, type: 2}
+  aggressionWeight: 1.45
+  sustainWeight: 0.8
+  controlWeight: 0.9
+  hasPhaseTwo: 0
+  phaseTwoHealthThresholdNormalized: 0.5
+  phaseTwoAggressionMultiplier: 1.35
+  phaseTwoSustainMultiplier: 1.1
+  phaseTwoControlMultiplier: 1.25
+  phaseTwoDrawBonus: 1
+  phaseTwoFlatDamageBonus: 4
